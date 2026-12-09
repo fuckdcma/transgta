@@ -109,7 +109,21 @@
       "status": "translated_structure_verified",
       "commit": "5be2a65dd4552772dea2d7cb9c6350037a445aca",
       "context_limit": "Two anonymous actors; street speech for rows 1-435, police speech from row 436. No gameplay or verified addressee metadata. Ambiguous slang including 'muttin it', 'rip somethin', 'to da bone', and 'fuck with you tomorrow' requires contextual review."
+    },
+    {
+      "patch": "010",
+      "source": "source/600file/american_bot_ready_patch_010.tsv",
+      "output": "translated/american_bot_ready_patch_010.tsv",
+      "records": 500,
+      "translated": 499,
+      "source_blank_rows": [],
+      "unchanged_numeric_rows": [
+        227
+      ],
+      "status": "translated_structure_verified",
+      "commit": "aa422374c6dacb4c080c702a24d98540a4740f7b",
+      "context_limit": "Anonymous police voice; no gameplay or verified addressee metadata. Apparent typo 'shorts fired' interpreted as 'shots fired'; preserved source. Row 424 explicitly links 10-29 to robbery in this game dialogue; preserve radio code. K9 commands Aus/Fuss interpreted from context."
     }
   ],
-  "next_patch": "010"
+  "next_patch": "011"
 }
