@@ -59,7 +59,18 @@
       "status": "translated_structure_verified",
       "commit": "5a1491d138f5ab68fd00b10694b4d236b73bca59",
       "context_limit": "Anonymous actor ID; no gameplay or verified addressee metadata. Interpreted 'Fass!' as K9 attack command and apparent typo 'feeling on a personal watercraft' as 'fleeing'; retained unknown police codes 10-3, 10-33, 35. Source unchanged."
+    },
+    {
+      "patch": "006",
+      "source": "source/600file/american_bot_ready_patch_006.tsv",
+      "output": "translated/american_bot_ready_patch_006.tsv",
+      "records": 500,
+      "translated": 500,
+      "source_blank_rows": [],
+      "status": "translated_structure_verified",
+      "commit": "facdcc2b4583c2eea52bc873ae9a566821e25bd0",
+      "context_limit": "Anonymous actor ID; no gameplay or verified addressee metadata. Interpreted 'Los! Los! Easy!' as K9 release command, and 'piece' as firearm in casual dialogue; verify with audio/gameplay."
     }
   ],
-  "next_patch": "006"
+  "next_patch": "007"
 }
