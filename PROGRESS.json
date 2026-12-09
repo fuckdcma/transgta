@@ -98,7 +98,18 @@
       "status": "translated_structure_verified",
       "commit": "d17cb3d65dfbc3ced43d53d57307874e6337e40f",
       "context_limit": "Two anonymous actors; switch to colloquial street speech at data row 285. No gameplay or verified addressee metadata. Apparent typo 'feeling the scene' interpreted as 'fleeing the scene'; original unchanged. Ambiguous slang including 'shones', 'motion', 'First hand bids itself', 'Fuck with you, girl?' requires review."
+    },
+    {
+      "patch": "009",
+      "source": "source/600file/american_bot_ready_patch_009.tsv",
+      "output": "translated/american_bot_ready_patch_009.tsv",
+      "records": 500,
+      "translated": 500,
+      "source_blank_rows": [],
+      "status": "translated_structure_verified",
+      "commit": "5be2a65dd4552772dea2d7cb9c6350037a445aca",
+      "context_limit": "Two anonymous actors; street speech for rows 1-435, police speech from row 436. No gameplay or verified addressee metadata. Ambiguous slang including 'muttin it', 'rip somethin', 'to da bone', and 'fuck with you tomorrow' requires contextual review."
     }
   ],
-  "next_patch": "009"
+  "next_patch": "010"
 }
