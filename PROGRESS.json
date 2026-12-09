@@ -145,7 +145,20 @@
       "status": "translated_structure_verified",
       "commit": "048b71585fb579b09b1f177c52e0ccae93903ee4",
       "context_limit": "Anonymous police voice; no gameplay/audio or verified addressee metadata. 'C'mon, such!' interpreted as German search command 'Such!' in K9 context; 'Stellen!' interpreted as command to confront/hold suspect. Ambiguous slang and speaker intent require review. Preserved unusual source unit numbers 241 and 596."
+    },
+    {
+      "patch": "013",
+      "source": "source/600file/american_bot_ready_patch_013.tsv",
+      "output": "translated/american_bot_ready_patch_013.tsv",
+      "records": 500,
+      "translated": 499,
+      "source_blank_rows": [
+        387
+      ],
+      "status": "translated_structure_verified",
+      "commit": "731a20e2a6347bf0476b79bdbb9a2331cb36e006",
+      "context_limit": "Two anonymous actors; police dialogue rows 1–298, street dialogue from row 299. No gameplay/audio or verified addressee metadata. Ambiguous lines including 'prepare the guestrooms', 'big and brave', 'raise', 'pass that', 'heat' and 'cappin' require contextual review."
     }
   ],
-  "next_patch": "013"
+  "next_patch": "014"
 }
