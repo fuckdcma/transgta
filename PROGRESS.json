@@ -123,7 +123,18 @@
       "status": "translated_structure_verified",
       "commit": "aa422374c6dacb4c080c702a24d98540a4740f7b",
       "context_limit": "Anonymous police voice; no gameplay or verified addressee metadata. Apparent typo 'shorts fired' interpreted as 'shots fired'; preserved source. Row 424 explicitly links 10-29 to robbery in this game dialogue; preserve radio code. K9 commands Aus/Fuss interpreted from context."
+    },
+    {
+      "patch": "011",
+      "source": "source/600file/american_bot_ready_patch_011.tsv",
+      "output": "translated/american_bot_ready_patch_011.tsv",
+      "records": 500,
+      "translated": 500,
+      "source_blank_rows": [],
+      "status": "translated_structure_verified",
+      "commit": "4b730095c44755004739b95a118f28914ebe62c5",
+      "context_limit": "Anonymous police voice; no gameplay/audio or verified addressee metadata. Casual references to Morrison, Peters and the alligator guy interpreted from local context; ambiguous commands require in-game review."
     }
   ],
-  "next_patch": "011"
+  "next_patch": "012"
 }
