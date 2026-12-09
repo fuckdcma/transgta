@@ -10,7 +10,7 @@ Air support	Không yểm	Cảnh sát
 PWC	Mô tô nước	Phương tiện
 NOOSE	NOOSE	Giữ nguyên tên đơn vị
 PIT	PIT	Giữ nguyên mã kỹ thuật
-10-29	10-29	Giữ nguyên mã bộ đàm
+10-29	10-29	Giữ nguyên mã bộ đàm; patch 010 dòng 424 xác định ngữ cảnh vụ cướp trong game
 10-19	10-19	Giữ nguyên mã bộ đàm
 K9 unit	Đơn vị chó nghiệp vụ	Cảnh sát
 SWAT	SWAT	Giữ nguyên tên đơn vị
@@ -65,3 +65,8 @@ Twelve	Cảnh sát	Tiếng lóng đường phố
 Strapped	Mang súng	Tiếng lóng đường phố
 Stack	Một nghìn đô	Tiếng lóng tiền bạc Mỹ
 Gutta	Dân giang hồ	Tiếng lóng; tùy ngữ cảnh
+Aus!	Nhả ra!	Lệnh chó nghiệp vụ tiếng Đức
+Fuss!	Đi sát chân!	Lệnh chó nghiệp vụ tiếng Đức
+License and registration	Bằng lái và giấy đăng ký xe	Kiểm tra giao thông
+Robbery	Vụ cướp	Phân biệt với theft (trộm cắp)
+Officer Niven	Sĩ quan Niven	Tên riêng; chưa xác minh danh tính
