@@ -205,7 +205,20 @@
       "status": "translated_structure_verified",
       "commit": "b48c2e07b6da5d6c232783f1e1f477f75dc9612c",
       "context_limit": "Police voice rows 1–290, civilian complaint voice rows 291–500. No gameplay/audio or verified addressee metadata. Baby/honey and some gendered pronouns inferred from local dialogue, require contextual review. Preserved all timing tags."
+    },
+    {
+      "patch": "018",
+      "source": "source/600file/american_bot_ready_patch_018.tsv",
+      "output": "translated/american_bot_ready_patch_018.tsv",
+      "records": 500,
+      "translated": 499,
+      "source_blank_rows": [
+        327
+      ],
+      "status": "translated_structure_verified",
+      "commit": "f1a5628f95710248ddfe41aeac02b0f6363ac54c",
+      "context_limit": "Same civilian complaint voice as patch 017; no gameplay/audio or verified addressee metadata. Retain source names Marge, Larry, Arnold Jankowski, Capri, Leonida. QR test retained as source wording rather than silently correcting to IQ. Phone-call addressees and gendered pronouns inferred locally; require contextual review. All timing tags preserved."
     }
   ],
-  "next_patch": "018"
+  "next_patch": "019"
 }
