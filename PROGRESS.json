@@ -70,7 +70,21 @@
       "status": "translated_structure_verified",
       "commit": "facdcc2b4583c2eea52bc873ae9a566821e25bd0",
       "context_limit": "Anonymous actor ID; no gameplay or verified addressee metadata. Interpreted 'Los! Los! Easy!' as K9 release command, and 'piece' as firearm in casual dialogue; verify with audio/gameplay."
+    },
+    {
+      "patch": "007",
+      "source": "source/600file/american_bot_ready_patch_007.tsv",
+      "output": "translated/american_bot_ready_patch_007.tsv",
+      "records": 500,
+      "translated": 499,
+      "source_blank_rows": [],
+      "unchanged_numeric_rows": [
+        297
+      ],
+      "status": "translated_structure_verified",
+      "commit": "ad6247f7d8877562aaff687953cbf43ba79ae97f",
+      "context_limit": "Anonymous actor ID; no gameplay or verified addressee metadata. Kept standalone numeric value 1 unchanged; retained radio code 10-97. K9 and ambiguous casual dialogue require contextual review."
     }
   ],
-  "next_patch": "007"
+  "next_patch": "008"
 }
