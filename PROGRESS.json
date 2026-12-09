@@ -158,7 +158,21 @@
       "status": "translated_structure_verified",
       "commit": "731a20e2a6347bf0476b79bdbb9a2331cb36e006",
       "context_limit": "Two anonymous actors; police dialogue rows 1–298, street dialogue from row 299. No gameplay/audio or verified addressee metadata. Ambiguous lines including 'prepare the guestrooms', 'big and brave', 'raise', 'pass that', 'heat' and 'cappin' require contextual review."
+    },
+    {
+      "patch": "014",
+      "source": "source/600file/american_bot_ready_patch_014.tsv",
+      "output": "translated/american_bot_ready_patch_014.tsv",
+      "records": 500,
+      "translated": 498,
+      "source_blank_rows": [
+        123,
+        188
+      ],
+      "status": "translated_structure_verified",
+      "commit": "1cfb6f387672c06c6765131e18d87a629c50d211",
+      "context_limit": "Two anonymous actors; street dialogue rows 1–454, police dialogue from row 455. No gameplay/audio or verified addressee metadata. Ambiguous slang including 'pass that', 'pole', 'good dope', and 'pound' requires contextual review."
     }
   ],
-  "next_patch": "014"
+  "next_patch": "015"
 }
