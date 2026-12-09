@@ -84,7 +84,21 @@
       "status": "translated_structure_verified",
       "commit": "ad6247f7d8877562aaff687953cbf43ba79ae97f",
       "context_limit": "Anonymous actor ID; no gameplay or verified addressee metadata. Kept standalone numeric value 1 unchanged; retained radio code 10-97. K9 and ambiguous casual dialogue require contextual review."
+    },
+    {
+      "patch": "008",
+      "source": "source/600file/american_bot_ready_patch_008.tsv",
+      "output": "translated/american_bot_ready_patch_008.tsv",
+      "records": 500,
+      "translated": 498,
+      "source_blank_rows": [
+        351,
+        426
+      ],
+      "status": "translated_structure_verified",
+      "commit": "d17cb3d65dfbc3ced43d53d57307874e6337e40f",
+      "context_limit": "Two anonymous actors; switch to colloquial street speech at data row 285. No gameplay or verified addressee metadata. Apparent typo 'feeling the scene' interpreted as 'fleeing the scene'; original unchanged. Ambiguous slang including 'shones', 'motion', 'First hand bids itself', 'Fuck with you, girl?' requires review."
     }
   ],
-  "next_patch": "008"
+  "next_patch": "009"
 }
