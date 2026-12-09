@@ -183,7 +183,18 @@
       "status": "translated_structure_verified",
       "commit": "fbe296022cf97f3eba2a06c542b3d1321f1050cb",
       "context_limit": "Anonymous police voice; no gameplay/audio or verified addressee metadata. Row 225 contains disfluent source, interpreted as warning not to cause trouble; rows 177 and 427 refer to 'body', rendered as person being carried without assuming death. Belville and Hamlet retained as source proper names."
+    },
+    {
+      "patch": "016",
+      "source": "source/600file/american_bot_ready_patch_016.tsv",
+      "output": "translated/american_bot_ready_patch_016.tsv",
+      "records": 500,
+      "translated": 500,
+      "source_blank_rows": [],
+      "status": "translated_structure_verified",
+      "commit": "eca02a70abdc0d9493ac947373a4fd12ebbc3804",
+      "context_limit": "Anonymous police voice; no gameplay/audio or verified addressee metadata. 'Flash!' interpreted as flashbang warning; 'hit' in ambiguous short lines kept generic where possible; 'under the influence' not tied to a specific substance."
     }
   ],
-  "next_patch": "016"
+  "next_patch": "017"
 }
